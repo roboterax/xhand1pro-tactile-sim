@@ -1,0 +1,63 @@
+# XdTactiSim
+
+[English](README_EN.md) | [中文](README.md)
+
+**Version: 1.2.1** (based on upstream commit `60d9804`; see [CHANGELOG.md](CHANGELOG.md))
+
+An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** dexterous hand (left / right). It provides two kinds of tactile modules:
+
+- Fingertip tactile sensor **TS-F-B**, which outputs 12 feature channels:
+    - Proximity [0];
+
+    - 2D force [1–2]: normal force and tangential force along the up-down direction;
+
+    - 3D force [3–5]: normal force, tangential force, and tangential force direction (0–359°, where the fingertip direction is 0°);
+
+    - Raw capacitance [6–11]: raw capacitance values of the 6 pressure channels.
+
+- Finger-pad tactile sensor **TS-M-XD**, which outputs 20 feature channels:
+    - Normal force [0–9]: normal force of the 10 channels;
+
+    - Raw capacitance [10–19]: raw capacitance values of the 10 pressure channels.
+
+
+## Installation
+
+- The project is based on Isaac Sim 4.5.0: [Download Isaac Sim 4.5.0](https://docs.isaacsim.omniverse.nvidia.com/4.5.0/installation/download.html);
+- Install Isaac Lab: [Isaac Lab Installation](https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/binaries_installation.html).
+
+## XHAND1 Pro Left / Right Hand Models
+
+Based on the official XHAND1 Pro URDF V1.1, with Tashan tactile modules mounted on both hands, loaded directly from URDF in Isaac Lab:
+
+```bash
+./model/xhand1pro/xhand1pro_right_ts.urdf   # right hand
+./model/xhand1pro/xhand1pro_left_ts.urdf    # left hand
+```
+
+```python
+from model import XHAND1PRO_LEFT_CFG, XHAND1PRO_RIGHT_CFG
+```
+
+See the **[XHAND1 Pro Integration Guide](docs/XHAND1Pro_Integration_EN.md)** for joint control, pad naming and reading tactile data.
+
+Tactile feature library (Linux / Python 3.10):
+
+```bash
+./ts_sensor_lib/register_sensor.so
+```
+
+## Demo
+
+- Dexterous-hand tactile modules:
+```bash
+cd <your_workspace>
+git clone https://github.com/roboterax/xhand1pro-tactile-sim.git XdTactiSim
+conda activate env_isaaclab     # activate the Isaac Lab environment
+python XdTactiSim/tactile_demo_xhand1pro.py                # XHAND1 Pro, both hands
+python XdTactiSim/tactile_demo_xhand1pro.py --hand left    # left hand only
+```
+
+## License
+
+Licensed under the Apache License 2.0.

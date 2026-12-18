@@ -1,0 +1,1 @@
+from .register_sensor import TSsensor

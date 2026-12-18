@@ -1,0 +1,1 @@
+from .xhand import XHAND1PRO_LEFT_CFG, XHAND1PRO_RIGHT_CFG
