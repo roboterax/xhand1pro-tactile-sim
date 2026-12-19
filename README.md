@@ -2,7 +2,7 @@
 
 [English](README_EN.md) | [中文](README.md)
 
-**版本：1.2.1**（基于原始仓库 commit `60d9804`，更新记录见 [CHANGELOG.md](CHANGELOG.md)）
+**版本：1.2.2**（基于原始仓库 commit `b2724aa`，更新记录见 [CHANGELOG.md](CHANGELOG.md)）
 
 灵巧手 **XHAND1 Pro**（左手 / 右手）触觉传感器 Isaacsim 仿真环境，提供以下2种触觉模组：
 
@@ -19,6 +19,8 @@
     - 法向力[0~9]；10通道法向力
 
     - 原始电容值[10~19]: 10个压力通道原始电容值。
+
+![XHAND1 Pro 仿真预览](docs/xhand_ok.jpg)
 
 
 ## 安装
@@ -60,4 +62,6 @@ python XdTactiSim/tactile_demo_xhand1pro.py --hand left    # 只加载左手
 
 ## License
 
-基于 Apache License 2.0 授权。
+触觉传感器模型与仿真库由 **Tashan** 开发并提供，XHAND1 Pro 集成由 RobotEra 维护。
+
+基于 Apache License 2.0 授权，Copyright 2026 Tashan。

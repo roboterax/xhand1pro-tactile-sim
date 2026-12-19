@@ -2,7 +2,7 @@
 
 [English](README_EN.md) | [中文](README.md)
 
-**Version: 1.2.1** (based on upstream commit `60d9804`; see [CHANGELOG.md](CHANGELOG.md))
+**Version: 1.2.2** (based on upstream commit `b2724aa`; see [CHANGELOG.md](CHANGELOG.md))
 
 An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** dexterous hand (left / right). It provides two kinds of tactile modules:
 
@@ -19,6 +19,8 @@ An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** de
     - Normal force [0–9]: normal force of the 10 channels;
 
     - Raw capacitance [10–19]: raw capacitance values of the 10 pressure channels.
+
+![XHAND1 Pro simulation preview](docs/xhand_ok.jpg)
 
 
 ## Installation
@@ -60,4 +62,6 @@ python XdTactiSim/tactile_demo_xhand1pro.py --hand left    # left hand only
 
 ## License
 
-Licensed under the Apache License 2.0.
+The tactile sensor models and simulation library are developed and provided by **Tashan**; the XHAND1 Pro integration is maintained by RobotEra.
+
+Licensed under the Apache License 2.0. Copyright 2026 Tashan.

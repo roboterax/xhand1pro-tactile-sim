@@ -7,6 +7,17 @@ Version format / 版本号格式: `MAJOR.MINOR.PATCH`
 - **MINOR / 次版本**: our own feature changes. 我们自己的功能修改。
 - **PATCH / 修订号**: our own bug fixes. 我们自己的 bug 修复。
 
+## 1.2.2 — 2026-12-19
+
+Based on upstream commit / 基于原始仓库 commit: `b2724aa` (Add simulation preview image)
+
+- Added the simulation preview image to the README; updated `ts_sensor_lib/register_sensor.so` from upstream.
+  README 加入仿真预览图；`register_sensor.so` 更新为上游新版本。
+- Added Tashan attribution: LICENSE copyright line, NOTICE file and README credits.
+  加入 Tashan 署名：LICENSE 版权行、NOTICE 文件和 README 说明。
+- Install instructions now clone `roboterax/xhand1pro-tactile-sim`.
+  安装说明改为克隆 `roboterax/xhand1pro-tactile-sim`。
+
 ## 1.2.1 — 2026-12-03
 
 Based on upstream commit / 基于原始仓库 commit: `60d9804` (add xhand1pro_left_ts)
