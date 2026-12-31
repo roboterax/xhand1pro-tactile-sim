@@ -3,7 +3,6 @@
     <mujoco>
         <compiler meshdir="../meshes" balanceinertia="true" discardvisual="false" />
     </mujoco>
-
     <link name="right_hand_link">
         <inertial>
             <origin xyz="-0.0026201269451798 -2.14335705870185E-07 0.0149898163174635" rpy="0 0 0" />
@@ -202,9 +201,6 @@
         <limit lower="0" upper="1.745" effort="0.884" velocity="1.696" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="thumb_tsm1_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -475,7 +471,6 @@
         <parent link="right_hand_thumb_mcp1_link" />
         <child link="thumb_tsm1_pad9" />
     </joint>
-
     <link name="right_hand_thumb_mcp1_back_link">
         <inertial>
             <origin xyz="-1.24739148794559E-06 -0.0153920676472055 -0.0199604412109452" rpy="0 0 0" />
@@ -535,9 +530,6 @@
         <limit lower="0" upper="1.571" effort="0.302" velocity="1.98" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="thumb_tsmb_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -808,7 +800,6 @@
         <parent link="right_hand_thumb_pip_link" />
         <child link="thumb_tsmb_pad9" />
     </joint>
-
     <link name="right_hand_thumb_pip_back_link">
         <inertial>
             <origin xyz="-3.26679283033076E-05 -0.0136068037203619 -0.0111113866265571" rpy="0 0 0" />
@@ -868,9 +859,6 @@
         <limit lower="0" upper="1.571" effort="0.295" velocity="2" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="thumb_tsf_pad01">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -1033,7 +1021,6 @@
         <parent link="right_hand_thumb_dip_link" />
         <child link="thumb_tsf_pad06" />
     </joint>
-
     <link name="right_hand_index_mcp0_link">
         <inertial>
             <origin xyz="0.000800179544239474 -1.24206200879939E-15 0.0116298858976673" rpy="0 0 0" />
@@ -1094,9 +1081,6 @@
         <limit lower="0" upper="1.745" effort="0.884" velocity="1.696" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="index_tsm1_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -1367,7 +1351,6 @@
         <parent link="right_hand_index_mcp1_link" />
         <child link="index_tsm1_pad9" />
     </joint>
-
     <link name="right_hand_index_mcp1_back_link">
         <inertial>
             <origin xyz="-0.0199604354789114 -1.25825468257762E-06 -0.0153920857401718" rpy="0 0 0" />
@@ -1427,9 +1410,6 @@
         <limit lower="0" upper="1.571" effort="0.302" velocity="1.98" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="index_tsm2_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -1759,9 +1739,6 @@
         <limit lower="0" upper="1.571" effort="0.295" velocity="2" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="index_tsf_pad01">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -1953,7 +1930,6 @@
         <axis xyz="0 0 0" />
         <dynamics damping="0" friction="0" />
     </joint>
-
     <link name="right_hand_mid_mcp0_link">
         <inertial>
             <origin xyz="0.000800179547578445 -1.25247034965525E-15 0.0116298858976672" rpy="0 0 0" />
@@ -2014,9 +1990,6 @@
         <limit lower="0" upper="1.745" effort="0.884" velocity="1.696" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="mid_tsm1_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -2287,7 +2260,6 @@
         <parent link="right_hand_mid_mcp1_link" />
         <child link="mid_tsm1_pad9" />
     </joint>
-
     <link name="right_hand_mid_mcp1_back_link">
         <inertial>
             <origin xyz="-0.0199604354789077 -1.258254671576E-06 -0.015392085740114" rpy="0 0 0" />
@@ -2347,9 +2319,6 @@
         <limit lower="0" upper="1.571" effort="0.302" velocity="1.98" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="mid_tsm2_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -2679,9 +2648,6 @@
         <limit lower="0" upper="1.571" effort="0.295" velocity="2" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="mid_tsf_pad01">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -2873,7 +2839,6 @@
         <axis xyz="0 0 0" />
         <dynamics damping="0" friction="0" />
     </joint>
-
     <link name="right_hand_ring_mcp0_link">
         <inertial>
             <origin xyz="0.00080017954481806 -1.23859256184744E-15 0.0116298858976672" rpy="0 0 0" />
@@ -2934,9 +2899,6 @@
         <limit lower="0" upper="1.745" effort="0.884" velocity="1.696" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="ring_tsm1_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -3207,7 +3169,6 @@
         <parent link="right_hand_ring_mcp1_link" />
         <child link="ring_tsm1_pad9" />
     </joint>
-
     <link name="right_hand_ring_mcp1_back_link">
         <inertial>
             <origin xyz="-0.0199604354789095 -1.25825467794417E-06 -0.0153920857400834" rpy="0 0 0" />
@@ -3267,9 +3228,6 @@
         <limit lower="0" upper="1.571" effort="0.302" velocity="1.98" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="ring_tsm2_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -3599,8 +3557,6 @@
         <limit lower="0" upper="1.571" effort="0.295" velocity="2" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
     <link name="ring_tsf_pad01">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -3851,7 +3807,6 @@
         <axis xyz="0 0 0" />
         <dynamics damping="0" friction="0" />
     </joint>
-
     <link name="right_hand_pinky_mcp0_link">
         <inertial>
             <origin xyz="0.000800179546620026 1.79717352111197E-15 0.0116298858976338" rpy="0 0 0" />
@@ -3912,9 +3867,6 @@
         <limit lower="0" upper="1.745" effort="0.884" velocity="1.696" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="pinky_tsm1_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -4185,7 +4137,6 @@
         <parent link="right_hand_pinky_mcp1_link" />
         <child link="pinky_tsm1_pad9" />
     </joint>
-
     <link name="right_hand_pinky_mcp1_back_link">
         <inertial>
             <origin xyz="-0.0199604354789124 -1.25825467103824E-06 -0.0153920857401496" rpy="0 0 0" />
@@ -4245,9 +4196,6 @@
         <limit lower="0" upper="1.571" effort="0.302" velocity="1.98" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="pinky_tsm2_pad0">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -4577,9 +4525,6 @@
         <limit lower="0" upper="1.571" effort="0.295" velocity="2" />
         <dynamics damping="0" friction="0" />
     </joint>
-
-
-
     <link name="pinky_tsf_pad01">
         <inertial>
             <origin xyz="0 0 0" rpy="0 0 0" />
@@ -4857,5 +4802,705 @@
         <child link="right_hand_plam_cos_1_link" />
         <axis xyz="0 0 0" />
         <dynamics damping="0" friction="0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_0_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_0_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_0_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_1_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_1_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_1_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_2_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_2_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_2_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_3_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_3_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_3_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_4_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_4_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_4_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_5_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_5_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_5_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_6_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_6_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_6_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_7_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_7_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_7_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_8_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_8_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_8_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd3_9_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd3_9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd3_9_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd3_9_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_0_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_0_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_0_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_1_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_1_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_1_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_2_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_2_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_2_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_3_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_3_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_3_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_4_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_4_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_4_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_5_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_5_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_5_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_6_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_6.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_6_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_6_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_7_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_7.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_7_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_7_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_8_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_8_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_8_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_palm_ts_xd4_9_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd4_9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_palm_ts_xd4_9_joint" type="fixed">
+        <origin xyz="0.0002 0 0" rpy="0 0 0" />
+        <parent link="right_hand_palm_link" />
+        <child link="right_hand_palm_ts_xd4_9_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_ltspalm_ts_xd5_0_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_0.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_ltspalm_ts_xd5_0_joint" type="fixed">
+        <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+        <parent link="right_hand_ltspalm_link" />
+        <child link="right_hand_ltspalm_ts_xd5_0_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_ltspalm_ts_xd5_1_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_ltspalm_ts_xd5_1_joint" type="fixed">
+        <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+        <parent link="right_hand_ltspalm_link" />
+        <child link="right_hand_ltspalm_ts_xd5_1_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_ltspalm_ts_xd5_2_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_ltspalm_ts_xd5_2_joint" type="fixed">
+        <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+        <parent link="right_hand_ltspalm_link" />
+        <child link="right_hand_ltspalm_ts_xd5_2_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_ltspalm_ts_xd5_3_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_ltspalm_ts_xd5_3_joint" type="fixed">
+        <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+        <parent link="right_hand_ltspalm_link" />
+        <child link="right_hand_ltspalm_ts_xd5_3_link" />
+        <axis xyz="0 0 0" />
+    </joint>
+    <link name="right_hand_ltspalm_ts_xd5_4_link">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0001" />
+            <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+            <material name="">
+                <color rgba="0 1 0 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://meshes/ts_xd5_4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="right_hand_ltspalm_ts_xd5_4_joint" type="fixed">
+        <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+        <parent link="right_hand_ltspalm_link" />
+        <child link="right_hand_ltspalm_ts_xd5_4_link" />
+        <axis xyz="0 0 0" />
     </joint>
 </robot>

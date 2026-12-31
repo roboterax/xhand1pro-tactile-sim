@@ -4,13 +4,13 @@
 
 Spawns the XHAND1 Pro hand(s) (official URDF V1.1 with Tashan pads), drops a thin plate onto each
 hand's fingertips, slowly closes and opens the fingers, and prints the tactile features from the
-TSsensor library.
+TSsensor library (finger modules and palm modules).
 
 Examples:
     python XdTactiSim/tactile_demo_xhand1pro.py                      # both hands
     python XdTactiSim/tactile_demo_xhand1pro.py --hand left
     python XdTactiSim/tactile_demo_xhand1pro.py --fingers index thumb --print_every 50
-    python XdTactiSim/tactile_demo_xhand1pro.py --headless
+    python XdTactiSim/tactile_demo_xhand1pro.py --headless --fingers index thumb
 """
 
 import argparse
@@ -18,7 +18,7 @@ import math
 
 from isaaclab.app import AppLauncher
 
-FINGERS = ("thumb", "index", "mid", "ring", "pinky")
+FINGERS = ("thumb", "index", "mid", "ring", "pinky", "palm")
 
 # One cycle: let the plate settle, then close/open the fingers.
 SETTLE_TIME = 1.0   # s
@@ -28,7 +28,7 @@ CYCLE_TIME = SETTLE_TIME + MOVE_TIME
 parser = argparse.ArgumentParser(description="XHAND1 Pro tactile demo (left / right / both hands).")
 parser.add_argument("--num_envs", type=int, default=1, help="Number of environments to spawn.")
 parser.add_argument("--hand", choices=("left", "right", "both"), default="both", help="Which hand(s) to spawn.")
-parser.add_argument("--fingers", nargs="+", choices=FINGERS, default=list(FINGERS), help="Fingers to print.")
+parser.add_argument("--fingers", nargs="+", choices=FINGERS, default=list(FINGERS), help="Fingers / palm to print.")
 parser.add_argument("--print_every", type=int, default=100, help="Print tactile features every N steps.")
 parser.add_argument("--no_debug_vis", action="store_true", help="Disable contact-sensor debug markers.")
 AppLauncher.add_app_launcher_args(parser)
@@ -55,12 +55,21 @@ HANDS = ("left", "right") if args_cli.hand == "both" else (args_cli.hand,)
 HAND_PRIM = {"left": "LeftHand", "right": "RightHand"}
 HAND_Y = {"left": 0.15, "right": -0.15} if args_cli.hand == "both" else {args_cli.hand: 0.0}
 
-# Tactile modules per finger: (module key, pad-name pattern).
+# Tactile modules per finger (or "palm"): (module key, pad-name pattern).
 #   tsf  : fingertip TS-F-B, 6 pads  -> 12 feature channels
 #   tsm1 : proximal finger-pad TS-M-XD (on mcp1 link), 10 pads -> 20 feature channels
 #   tsm2 : middle finger-pad TS-M-XD (on pip link), 10 pads -> 20 feature channels
 #          (named "tsmb" on the thumb)
-def finger_modules(finger: str):
+#   palm : xd3/xd4: palm pad TS-M-XD, 10 pads -> 20 feature channels
+#          xd5: thenar (ltspalm) TS-M-XD, 5 pads -> 10 feature channels
+def finger_modules(finger: str, hand: str):
+    if finger == "palm":
+        m0, m1, m2 = "xd3", "xd4", "xd5"
+        return (
+            (m0, f"{hand}_hand_palm_ts_{m0}_[0-9]_link"),
+            (m1, f"{hand}_hand_palm_ts_{m1}_[0-9]_link"),
+            (m2, f"{hand}_hand_ltspalm_ts_{m2}_[0-4]_link"),
+        )
     mid_name = "tsmb" if finger == "thumb" else "tsm2"
     return (
         ("tsf", f"{finger}_tsf_pad0[1-6]"),
@@ -111,7 +120,7 @@ def build_scene_cfg() -> XHand1ProSceneCfg:
         setattr(cfg, f"{hand}_hand", hand_cfg)
         setattr(cfg, f"{hand}_plate", plate_cfg(f"{prim}Plate", y))
         for finger in FINGERS:
-            for module, pattern in finger_modules(finger):
+            for module, pattern in finger_modules(finger, hand):
                 setattr(
                     cfg,
                     sensor_name(hand, finger, module),
@@ -172,10 +181,10 @@ def run_simulator(sim: sim_utils.SimulationContext, scene: InteractiveScene):
             for hand in HANDS:
                 plate = scene[f"{hand}_plate"]
                 for finger in args_cli.fingers:
-                    for module, _ in finger_modules(finger):
+                    for module, _ in finger_modules(finger, hand):
                         name = sensor_name(hand, finger, module)
-                        cube_ref = plate if module == "tsf" else None
-                        print(f"[{name}] {TSsensor(scene[name], cube_ref=cube_ref)}")
+                        features = TSsensor(scene[name], cube_ref=plate if module == "tsf" else None)
+                        print(f"[{name}] {features}")
 
 
 def main():

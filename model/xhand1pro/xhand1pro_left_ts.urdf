@@ -1205,93 +1205,6 @@
     <axis xyz="0 0 0" />
     <dynamics damping="0" friction="0" />
   </joint>
-  <link name="left_hand_ltspalm_cos_link">
-    <inertial>
-      <origin xyz="-1.21430643318376E-15 6.17561557447743E-16 -8.32667268468867E-17" rpy="0 0 0" />
-      <mass value="0.001" />
-      <inertia ixx="1e-8" ixy="0" ixz="0" iyy="1e-8" iyz="0" izz="1e-8" />
-    </inertial>
-    <visual>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_ltspalm_cos_link.STL" />
-      </geometry>
-      <material name="">
-        <color rgba="0.055 0.055 0.063 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_ltspalm_cos_link.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_hand_ltspalm_cos_joint" type="fixed">
-    <origin xyz="0.008909102301568 0.0145242960575141 0.0187338748658619" rpy="0 0 0.055836399756889" />
-    <parent link="left_hand_ltspalm_link" />
-    <child link="left_hand_ltspalm_cos_link" />
-    <axis xyz="0 0 0" />
-    <dynamics damping="0" friction="0" />
-  </joint>
-  <link name="left_hand_plam_cos_0_link">
-    <inertial>
-      <origin xyz="-3.46944695195361E-18 1.73472347597681E-18 -1.38777878078145E-17" rpy="0 0 0" />
-      <mass value="0.001" />
-      <inertia ixx="1e-8" ixy="0" ixz="0" iyy="1e-8" iyz="0" izz="1e-8" />
-    </inertial>
-    <visual>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_plam_cos_0_link.STL" />
-      </geometry>
-      <material name="">
-        <color rgba="0.055 0.055 0.063 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_plam_cos_0_link.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_hand_plam_cos_0_joint" type="fixed">
-    <origin xyz="0.0228 -0.012 0.0825" rpy="0 0 0" />
-    <parent link="left_hand_link" />
-    <child link="left_hand_plam_cos_0_link" />
-    <axis xyz="0 0 0" />
-    <dynamics damping="0" friction="0" />
-  </joint>
-  <link name="left_hand_plam_cos_1_link">
-    <inertial>
-      <origin xyz="3.46944695195361E-18 2.27467399229371E-15 -6.93889390390723E-18" rpy="0 0 0" />
-      <mass value="0.001" />
-      <inertia ixx="1e-8" ixy="0" ixz="0" iyy="1e-8" iyz="0" izz="1e-8" />
-    </inertial>
-    <visual>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_plam_cos_1_link.STL" />
-      </geometry>
-      <material name="">
-        <color rgba="0.055 0.055 0.063 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/left/left_hand_plam_cos_1_link.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint name="left_hand_plam_cos_1_joint" type="fixed">
-    <origin xyz="0.0284000000000011 0 0.0380000000000002" rpy="0 0 0" />
-    <parent link="left_hand_link" />
-    <child link="left_hand_plam_cos_1_link" />
-    <axis xyz="0 0 0" />
-    <dynamics damping="0" friction="0" />
-  </joint>
   <link name="thumb_tsm1_pad0">
     <inertial>
       <origin xyz="0 0 0" rpy="0 0 0" />
@@ -4801,5 +4714,705 @@
     <origin xyz="0.00566 0 0.02068" rpy="0 0 -1.57" />
     <parent link="left_hand_pinky_dip_link" />
     <child link="pinky_tsf_pad06" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_0_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_0_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_0_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_1_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_1_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_1_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_2_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_2_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_2_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_3_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_3_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_3_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_4_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_4_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_4_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_5_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_5_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_5_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_6_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_6_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_6_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_7_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_7_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_7_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_8_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_8.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_8.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_8_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_8_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd3_9_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd3_9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd3_9_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd3_9_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_0_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_0_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_0_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_1_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_1_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_1_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_2_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_2_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_2_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_3_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_3_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_3_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_4_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_4_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_4_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_5_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_5_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_5_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_6_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_6_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_6_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_7_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_7.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_7_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_7_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_8_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_8.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_8.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_8_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_8_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_palm_ts_xd4_9_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd4_9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_palm_ts_xd4_9_joint" type="fixed">
+    <origin xyz="0.0002 0 0" rpy="0 0 0" />
+    <parent link="left_hand_palm_link" />
+    <child link="left_hand_palm_ts_xd4_9_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_ltspalm_ts_xd5_0_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_0.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_ltspalm_ts_xd5_0_joint" type="fixed">
+    <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+    <parent link="left_hand_ltspalm_link" />
+    <child link="left_hand_ltspalm_ts_xd5_0_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_ltspalm_ts_xd5_1_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_ltspalm_ts_xd5_1_joint" type="fixed">
+    <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+    <parent link="left_hand_ltspalm_link" />
+    <child link="left_hand_ltspalm_ts_xd5_1_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_ltspalm_ts_xd5_2_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_ltspalm_ts_xd5_2_joint" type="fixed">
+    <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+    <parent link="left_hand_ltspalm_link" />
+    <child link="left_hand_ltspalm_ts_xd5_2_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_ltspalm_ts_xd5_3_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_ltspalm_ts_xd5_3_joint" type="fixed">
+    <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+    <parent link="left_hand_ltspalm_link" />
+    <child link="left_hand_ltspalm_ts_xd5_3_link" />
+    <axis xyz="0 0 0" />
+  </joint>
+  <link name="left_hand_ltspalm_ts_xd5_4_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1.0E-09" ixy="0.0" ixz="0.0" iyy="1.0E-09" iyz="0.0" izz="1.0E-09" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="">
+        <color rgba="0 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/tactile/ts_xd5_4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_hand_ltspalm_ts_xd5_4_joint" type="fixed">
+    <origin xyz="0.0004 0 0.0015" rpy="0 0 0" />
+    <parent link="left_hand_ltspalm_link" />
+    <child link="left_hand_ltspalm_ts_xd5_4_link" />
+    <axis xyz="0 0 0" />
   </joint>
 </robot>

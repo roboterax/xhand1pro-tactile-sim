@@ -2,9 +2,9 @@
 
 [English](README_EN.md) | [中文](README.md)
 
-**Version: 1.2.2** (based on upstream commit `b2724aa`; see [CHANGELOG.md](CHANGELOG.md))
+**Version: 1.3.0** (based on upstream commit `b2724aa`; see [CHANGELOG.md](CHANGELOG.md))
 
-An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** dexterous hand (left / right). It provides two kinds of tactile modules:
+An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** dexterous hand (left / right). The following Tashan tactile modules are mounted:
 
 - Fingertip tactile sensor **TS-F-B**, which outputs 12 feature channels:
     - Proximity [0];
@@ -20,6 +20,10 @@ An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** de
 
     - Raw capacitance [10–19]: raw capacitance values of the 10 pressure channels.
 
+- Palm tactile sensor **TS-M-XD** (same names on both hands):
+    - Palm modules `xd3`, `xd4` (10 channels each) and thenar module `xd5` (5 channels).
+    - The 10-channel modules output 20 dims (normal force [0–9] + raw capacitance [10–19]); the 5-channel thenar module outputs 10 dims (normal force [0–4] + raw capacitance [5–9]).
+
 ![XHAND1 Pro simulation preview](docs/xhand_ok.jpg)
 
 
@@ -30,7 +34,7 @@ An Isaac Sim simulation environment for tactile sensors on the **XHAND1 Pro** de
 
 ## XHAND1 Pro Left / Right Hand Models
 
-Based on the official XHAND1 Pro URDF V1.1, with Tashan tactile modules mounted on both hands, loaded directly from URDF in Isaac Lab:
+Based on the official XHAND1 Pro URDF V1.1, with both finger and palm Tashan tactile modules mounted on both hands, loaded directly from URDF in Isaac Lab:
 
 ```bash
 ./model/xhand1pro/xhand1pro_right_ts.urdf   # right hand
@@ -51,13 +55,25 @@ Tactile feature library (Linux / Python 3.10):
 
 ## Demo
 
+The current demo is two-stage: first a thin plate drops onto the fingertips and the fingers close; then a palm plate is placed on the palm and the fingers close again. Contact debug markers are off by default; pass `--debug_vis` to show them.
+
+The original `tactile_demo_xhand1pro.py` is kept as the original fingertip-plate demo.
+
 - Dexterous-hand tactile modules:
 ```bash
 cd <your_workspace>
 git clone https://github.com/roboterax/xhand1pro-tactile-sim.git XdTactiSim
 conda activate env_isaaclab     # activate the Isaac Lab environment
-python XdTactiSim/tactile_demo_xhand1pro.py                # XHAND1 Pro, both hands
-python XdTactiSim/tactile_demo_xhand1pro.py --hand left    # left hand only
+python XdTactiSim/tactile_demo_palm_a.py                # two-stage palm demo, both hands
+python XdTactiSim/tactile_demo_palm_a.py --hand left    # left hand only
+python XdTactiSim/tactile_demo_palm_a.py --fingers palm # print palm module data only
+python XdTactiSim/tactile_demo_palm_a.py --debug_vis    # show contact debug markers
+```
+
+Original fingertip-plate demo:
+
+```bash
+python XdTactiSim/tactile_demo_xhand1pro.py                # original fingertip-plate demo, both hands
 ```
 
 ## License
